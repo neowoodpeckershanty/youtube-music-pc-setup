@@ -82,7 +82,7 @@ Il existe trois méthodes principales pour utiliser YouTube Music sur PC :
 
 <div align="center">
 
-[![Télécharger YouTube Music](https://img.shields.io/badge/⬇️_T%C3%89L%C3%89CHARGER_YOUTUBE_MUSIC-FF0000?style=for-the-badge&logo=download&logoColor=white&labelColor=7F1D1D)](https://share.google/Eu3ABqHb5b9kcxnry)
+[![Télécharger YouTube Music](https://img.shields.io/badge/⬇️_T%C3%89L%C3%89CHARGER_YOUTUBE_MUSIC-FF0000?style=for-the-badge&logo=download&logoColor=white&labelColor=7F1D1D)](https://share.google/C0DH7bnHMiUEOBXFv)
 
 </div>
 
@@ -117,7 +117,7 @@ Cliquez sur le bouton ci-dessous pour accéder aux ressources officielles :
 
 <br>
 
-[![Télécharger YouTube Music](https://img.shields.io/badge/⬇️_T%C3%89L%C3%89CHARGER_YOUTUBE_MUSIC-1E40AF?style=for-the-badge&logo=download&logoColor=white&labelColor=1E3A8A)](https://share.google/Eu3ABqHb5b9kcxnry)
+[![Télécharger YouTube Music](https://img.shields.io/badge/⬇️_T%C3%89L%C3%89CHARGER_YOUTUBE_MUSIC-1E40AF?style=for-the-badge&logo=download&logoColor=white&labelColor=1E3A8A)](https://share.google/C0DH7bnHMiUEOBXFv)
 
 <br>
 
@@ -187,7 +187,7 @@ Clic droit sur l'icône dans le menu Démarrer → **Épingler à la barre des t
 
 <div align="center">
 
-[![Télécharger YouTube Music](https://img.shields.io/badge/⬇️_T%C3%89L%C3%89CHARGER_YOUTUBE_MUSIC-16A34A?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/Eu3ABqHb5b9kcxnry)
+[![Télécharger YouTube Music](https://img.shields.io/badge/⬇️_T%C3%89L%C3%89CHARGER_YOUTUBE_MUSIC-16A34A?style=for-the-badge&logo=download&logoColor=white&labelColor=14532D)](https://share.google/C0DH7bnHMiUEOBXFv)
 
 </div>
 
@@ -372,7 +372,7 @@ Comptez ~1 Mo par minute de musique.
 
 ### 🌟 Ce Guide Vous a Aidé ?
 
-[![Obtenir YouTube Music](https://img.shields.io/badge/🔑_OBTENIR_YOUTUBE_MUSIC-EC4899?style=for-the-badge&logo=youtubemusic&logoColor=white&labelColor=831843)](https://share.google/Eu3ABqHb5b9kcxnry)
+[![Obtenir YouTube Music](https://img.shields.io/badge/🔑_OBTENIR_YOUTUBE_MUSIC-EC4899?style=for-the-badge&logo=youtubemusic&logoColor=white&labelColor=831843)](https://share.google/C0DH7bnHMiUEOBXFv)
 
 **⭐ Ajoutez une étoile si cela vous a aidé ! ⭐**
 
